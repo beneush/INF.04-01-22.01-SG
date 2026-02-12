@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="hrabonszcze.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            BackgroundColor="White"
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Rejestruj konto"
+                FontSize="Large"
+                BackgroundColor="Teal"
+                HorizontalOptions="Fill"/>
+            <Label
+                Text="Podaj e-mail:"/>
+            <Entry
+                Placeholder="email"
+                x:Name="EmailEntry"/>
+            <Label
+                Text="Podaj hasło:"/>
+            <Entry 
+                Placeholder="Podaj hasło"
+                IsPassword="True"/>
+            <Label
+                Text="Powtórz hasło:"/>
+            <Entry
+                Placeholder="Powtórz hasło"
+                IsPassword="True"/>
+            <Button
+                Text="Zatwierdź"
+                Clicked="OnSubmitClicked"/>
+            <Label
+                Text=""
+                HorizontalOptions="Center"
+                x:Name="ResultLabel"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
